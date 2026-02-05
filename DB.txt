@@ -1,0 +1,5 @@
+DB_HOST=localhost
+DB_USER=root
+DB_PASS=yourpassword
+DB_NAME=dotix_jobs
+WEBHOOK_URL=https://webhook.site/<your-i
